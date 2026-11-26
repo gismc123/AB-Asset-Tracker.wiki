@@ -1,0 +1,1 @@
+AB Asset Tracker is a community add-on, not affiliated with or endorsed by the Actual Budget project. All numbers in this wiki are made up. [Repository](https://github.com/gismc123/AB-Asset-Tracker) · [Issues](https://github.com/gismc123/AB-Asset-Tracker/issues) · [Patreon](https://patreon.com/IvanS1123)
